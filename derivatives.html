@@ -1,0 +1,299 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <!-- Google tag (gtag.js) -->
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-SS1TQXK43T"></script>
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  gtag('js', new Date());
+
+  gtag('config', 'G-SS1TQXK43T');
+</script>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Derivatives Trading - Deep Pockets</title>
+    <meta name="description"
+        content="Trade derivatives with expert guidance. Futures and options strategies for advanced investors.">
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/icon?family=Material+Icons+Round" rel="stylesheet">
+    <link rel="icon" type="image/png" href="images/favicon.ico">
+</head>
+
+<body>
+    <div class="ticker-wrap">
+        <div class="ticker" id="ticker-content"></div>
+    </div>
+
+    <nav class="navbar">
+        <div class="container nav-container">
+            <div class="logo">
+                <a href="index.html"
+                    style="display: flex; align-items: center; gap: 12px; text-decoration: none; color: inherit;">
+                    <span class="logo-text">DEEPPOCKET INVESTMENTS</span>
+                </a>
+            </div>
+
+            <!-- Search bar removed as per user request -->
+
+            <div class="nav-links" id="nav-links">
+                <a href="index.html" class="nav-item">Home</a>
+                <a href="about.html" class="nav-item">About Us</a>
+
+                <!-- Equity Dropdown -->
+                <div class="nav-dropdown">
+                    <a href="#" class="nav-item dropdown-toggle">
+                        Equity
+                        <span class="material-icons-round dropdown-arrow">keyboard_arrow_down</span>
+                    </a>
+                    <div class="dropdown-menu">
+                        <a href="equity-overview.html" class="dropdown-item">Overview</a>
+                        <a href="trading.html" class="dropdown-item">Equity Trading</a>
+                        <a href="future-option.html" class="dropdown-item">Future Option</a>
+                        <a href="derivatives.html" class="dropdown-item">Derivatives</a>
+                        <a href="ipo.html" class="dropdown-item">IPO</a>
+                        <a href="demat.html" class="dropdown-item">Demat</a>
+                        <a href="stock-sip.html" class="dropdown-item">Stock SIP</a>
+                        <a href="pms.html" class="dropdown-item">PMS</a>
+                    </div>
+                </div>
+
+                <!-- Mutual Fund Dropdown -->
+                <div class="nav-dropdown">
+                    <a href="#" class="nav-item dropdown-toggle">
+                        Mutual Fund
+                        <span class="material-icons-round dropdown-arrow">keyboard_arrow_down</span>
+                    </a>
+                    <div class="dropdown-menu">
+                        <a href="mutual-fund-overview.html" class="dropdown-item">Overview</a>
+                        <a href="sip-calculator.html" class="dropdown-item">SIP</a>
+                        <a href="lumpsum-calculator.html" class="dropdown-item">Lumpsum</a>
+                        <a href="swp-calculator.html" class="dropdown-item">SWP</a>
+                        <a href="elss.html" class="dropdown-item">ELSS-Tax Saver</a>
+                        <a href="children-fund.html" class="dropdown-item">Childern Fund</a>
+                    </div>
+                </div>
+
+                <!-- Insurance Dropdown -->
+                <div class="nav-dropdown">
+                    <a href="#" class="nav-item dropdown-toggle">
+                        Insurance
+                        <span class="material-icons-round dropdown-arrow">keyboard_arrow_down</span>
+                    </a>
+                    <div class="dropdown-menu">
+                        <a href="insurance-overview.html" class="dropdown-item">Overview</a>
+                        <a href="health-insurance.html" class="dropdown-item">Health Insurance</a>
+                        <a href="personal-accident-insurance.html" class="dropdown-item">Personal Accident Insurance</a>
+                        <a href="term-plan.html" class="dropdown-item">Term Plan (Life Insurance)</a>
+                    </div>
+                </div>
+
+                <a href="contact-us.html" class="nav-item highlight">Contact Us</a>
+            </div>
+            <a href="https://wa.me/919106315912?text=Hello!%20I%20am%20interested%20in%20starting%20my%20financial%20journey%20with%20Deep%20Pockets."
+                class="btn-open-account">Open an Account</a>
+
+            <button class="mobile-menu-toggle" id="mobile-menu-toggle" aria-label="Toggle menu">
+                <span class="material-icons-round">menu</span>
+            </button>
+
+
+        </div>
+    </nav>
+
+    <section class="service-hero-section">
+        <div class="container service-hero-container">
+            <div class="service-hero-content">
+                <span class="hero-label">Derivatives <span>Trading</span></span>
+                <h1>Advanced Trading Strategies</h1>
+                <p class="service-hero-description">Master the art of derivatives trading with expert guidance. Leverage
+                    futures and options to maximize returns and hedge your portfolio.</p>
+                <div class="hero-cta">
+                    <a href="index.html#contact" class="btn-primary">Start Trading</a>
+                </div>
+            </div>
+            <div class="service-hero-image">
+                <div class="service-icon-wrapper">
+                    <span class="material-icons-round service-hero-icon">candlestick_chart</span>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="service-features-section">
+        <div class="container">
+            <div class="section-header">
+                <span class="hero-label">Derivatives <span>Benefits</span></span>
+                <h2>Why Trade Derivatives?</h2>
+            </div>
+            <div class="features-grid-3">
+                <div class="feature-card">
+                    <span class="material-icons-round feature-card-icon">speed</span>
+                    <h3>Leverage Trading</h3>
+                    <p>Control large positions with smaller capital through margin trading.</p>
+                </div>
+                <div class="feature-card">
+                    <span class="material-icons-round feature-card-icon">shield</span>
+                    <h3>Risk Hedging</h3>
+                    <p>Protect your portfolio from market volatility using hedging strategies.</p>
+                </div>
+                <div class="feature-card">
+                    <span class="material-icons-round feature-card-icon">swap_horiz</span>
+                    <h3>Flexible Strategies</h3>
+                    <p>Profit in both rising and falling markets with various trading strategies.</p>
+                </div>
+                <div class="feature-card">
+                    <span class="material-icons-round feature-card-icon">insights</span>
+                    <h3>Price Discovery</h3>
+                    <p>Benefit from efficient price discovery in liquid derivatives markets.</p>
+                </div>
+                <div class="feature-card">
+                    <span class="material-icons-round feature-card-icon">schedule</span>
+                    <h3>Time Flexibility</h3>
+                    <p>Choose from various expiry dates to match your trading horizon.</p>
+                </div>
+                <div class="feature-card">
+                    <span class="material-icons-round feature-card-icon">analytics</span>
+                    <h3>Expert Analysis</h3>
+                    <p>Access professional market analysis and trading recommendations.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="how-it-works-section">
+        <div class="container">
+            <div class="section-header">
+                <span class="hero-label">Trading <span>Process</span></span>
+                <h2>How to Start Derivatives Trading</h2>
+            </div>
+            <div class="steps-grid">
+                <div class="step-card">
+                    <div class="step-number">01</div>
+                    <h3>Account Setup</h3>
+                    <p>Activate derivatives trading in your Demat account with required permissions.</p>
+                </div>
+                <div class="step-card">
+                    <div class="step-number">02</div>
+                    <h3>Learn Strategies</h3>
+                    <p>Understand various derivatives strategies and risk management techniques.</p>
+                </div>
+                <div class="step-card">
+                    <div class="step-number">03</div>
+                    <h3>Start Trading</h3>
+                    <p>Execute trades based on market analysis and expert recommendations.</p>
+                </div>
+                <div class="step-card">
+                    <div class="step-number">04</div>
+                    <h3>Monitor Positions</h3>
+                    <p>Track your positions and adjust strategies based on market movements.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="cta-section">
+        <div class="container cta-container">
+            <h2>Ready to Trade Derivatives?</h2>
+            <p>Get expert guidance and start your derivatives trading journey today.</p>
+            <a href="index.html#contact" class="btn-primary">Contact Our Experts</a>
+        </div>
+    </section>
+
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-col">
+                    <h3>DeepPockets</h3>
+                    <p>Your trusted partner in financial growth. We help you navigate the markets with confidence and
+                        clarity.</p>
+                </div>
+                <div class="footer-col" style="text-align: left;">
+                    <h4>Quick Links</h4>
+                    <ul>
+                        <li><a href="index.html#home">Home</a></li>
+                        <li><a href="about.html">About</a></li>
+                        <li><a href="equity-overview.html">Services</a></li>
+                        <li><a href="index.html#contact">Contact</a></li>
+                    </ul>
+                </div>
+                <div class="footer-col" style="text-align: left;">
+                    <h4>Services</h4>
+                    <ul>
+                        <li><a href="equity-overview.html">Equity Overview</a></li>
+                        <li><a href="mutual-fund-overview.html">Mutual Funds</a></li>
+                        <li><a href="health-insurance.html">Insurance</a></li>
+                        <li><a href="sip-calculator.html">Calculators</a></li>
+                    </ul>
+                </div>
+                
+                <div class="footer-col">
+                    <h4>Follow Us</h4>
+                    <div class="social-icons">
+                        <a href="https://t.me/wealthboxpro" target="_blank" rel="noopener noreferrer" title="Telegram">
+                            <i class="fab fa-telegram"></i>
+                        </a>
+                        <a href="https://chat.whatsapp.com/Jzg89uG6OvlBYjm5nZSWbo" target="_blank"
+                            rel="noopener noreferrer" title="WhatsApp">
+                            <i class="fab fa-whatsapp"></i>
+                        </a>
+                        
+                    </div>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2025 DeepPockets. All rights reserved. <span style="margin: 0 10px;">|</span> Powered by <a href="https://bondbyte.in" target="_blank" style="color: inherit; text-decoration: none;">Bondbyte Technologies</a></p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Chatbot Widget -->
+    <div class="chatbot-container">
+        <!-- Chat Window (Hidden by default) -->
+        <div class="chat-window" id="chat-window">
+            <div class="chat-header">
+                <div class="header-info">
+                    <div class="bot-avatar">
+                        <img src="images/deeppockets_icon.png" alt="Bot Avatar" style="width: 100%; height: 100%; object-fit: cover; border-radius: 50%;">
+                    </div>
+                    <div>
+                        <h3>DeepPockets Assistant</h3>
+                        <span class="status">Online</span>
+                    </div>
+                </div>
+                <button class="close-chat" id="close-chat">
+                    <span class="material-icons-round">close</span>
+                </button>
+            </div>
+
+            <div class="chat-body" id="chat-body">
+                <!-- Messages will be injected here -->
+                <div class="message bot-message">
+                    Hello! 👋 I'm your DeepPockets virtual assistant. How can I help you grow your wealth today?
+                </div>
+            </div>
+
+            <div class="chat-options" id="chat-options">
+                <button class="option-btn" data-action="sip">Start SIP Investment</button>
+                <button class="option-btn" data-action="market">Market Updates</button>
+                <button class="option-btn" data-action="services">Our Services</button>
+                <button class="option-btn highlight" data-action="expert">Talk to Expert (WhatsApp)</button>
+            </div>
+        </div>
+
+        <!-- Toggle Button -->
+        <button class="chat-toggle-btn" id="chat-toggle">
+            <i class="fab fa-whatsapp"></i>
+            <span class="chat-notification-dot"></span>
+        </button>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+
+</html>
